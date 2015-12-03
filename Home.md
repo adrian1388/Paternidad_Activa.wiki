@@ -1,6 +1,6 @@
 # Welcome to the Paternidad_Activa wiki!
-## This is our BackLog:
-## Insights
+## Este es nuestro BackLog:
+## Insights / Hallazgos
 
 * El niño/a usa la tecnología en la casa.
 * El niño/a está siendo supervisado por la madre a la hora de usar tecnología.
