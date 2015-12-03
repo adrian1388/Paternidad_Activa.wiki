@@ -1,13 +1,14 @@
-# Sprint 1: Inicia 3 de Dic, termina 17 de Dic
+# Sprint 1:
+Inicia 3 de Dic, termina 17 de Dic
 
 ## ¿Cual es la meta del Sprint 1?
 
 Validar el concepto como tal. Que el usuario se sienta atraído con la aplicación.  
 Esto se conseguirá luego de probar los prototipos generados para cada uno de los stakeholders.  
 
-Se trabajarán **por lo menos una hora diaria en grupo de manera remota**. Semanalmente se trabajarán al menos 6 horas y por lo menos 3 de ellas con el ayudante académico.
+Se trabajarán **por lo menos una hora diaria en grupo de manera remota en la noche**. Semanalmente se trabajarán al menos 6 horas y por lo menos 3 de ellas con el ayudante académico.
 
-Los días sábados se probarán con los usuarios.
+Los días sábados se probarán con los usuarios mientras que las reuniones con el Product Owner serán los jueves a las 3:30PM
 
 ## ¿Con que hipótesis/historias de usuario vamos a trabajar en el Sprint 1?
 
@@ -30,17 +31,3 @@ Se validarán las siguientes hipótesis con sus respectivos prototipos:
 
 * Creemos que si proveemos una forma de potencializar e inculcar la comunicación de temas en común entre padre e hijo/a, podremos ayudar a mejorar la calidad de comunicación entre padre e hijo/a. Sabremos que esto es cierto cuando el niño converse con su padre no solo sobre temas de la escuela y sienta interés en conversar sobre temáticas en común.
 
-
-
-
-5. Indicar en github: 
-
-Que días del sprint van a trabajar?Horas de trabajo individual, Horas de trabajo en grupo
-
-Qué días del sprint van a reunirse con los usuarios?
-
-A que hora van a hacer las  standup meetings diarias?
-
-Planificar meetings con el product owner …
-
-Qué días van a probar sus avances?
