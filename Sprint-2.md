@@ -1,6 +1,6 @@
 Inicia 3 de Dic, termina 17 de Dic
 
-Meta de Sprint 2
+## Meta de Sprint 2
 
 El producto como prototipo estará completamente probado.
 El prototipo con gran parte de la funcionalidad estará desarrollado.
