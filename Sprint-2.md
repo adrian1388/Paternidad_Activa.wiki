@@ -1,4 +1,4 @@
-Inicia 3 de Dic, termina 17 de Dic
+Inicia 17 de Dic, termina 31 de Dic
 
 ## Meta de Sprint 2
 
