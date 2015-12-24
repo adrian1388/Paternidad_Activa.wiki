@@ -15,12 +15,15 @@ Los días sábados se probarán con los usuarios mientras que las reuniones con 
 Se propuso validar las siguientes hipótesis con sus respectivos prototipos lo-fi o hi-fi y los resultados fueron los siguientes:
 
 **Hipótesis:** Creemos que creando un sistema de recompensas, el niño/a se sentirá más atraído a usar esta solución. Sabremos que esto es cierto cuando el niño/a dedique frecuentemente tiempo a usarla.
+
 **Resultado:** Los niños se interesan mucho por los juegos en tabletas y dispositivos móviles, al igual que por los juegos propuestos en Internet.
 
 **Hipótesis:** Creemos que creando una aplicación juego interactivo de turnos entre padre e hijo, esto resultaría como un tema de conversación adicional en común entre ellos. Sabremos que esto es cierto cuando padre e hijo comenten entre ellos acerca de este juego.
+
 **Resultado:** Los niños juegan cuando están frente a sus padres por turnos.
 
 **Hipótesis:** Creemos que implementando un sistema de videollamadas padre e hijo podrían interactuar directamente y en tiempo real. Sabremos que esto es cierto cuando estas llamadas sean, en tiempo, prolongadas (pasando un umbral).
+
 **Resultado:** Esto no se ha podido probar, por el momento.
 
 ## ¿Con qué hipótesis/historias de usuario vamos a trabajar en los otros sprints?
