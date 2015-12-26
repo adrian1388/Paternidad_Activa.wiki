@@ -36,8 +36,8 @@ Sabremos que esto es cierto debido a que sin un chat se mermaría la colaborativ
 **Resultado:** Se debe incluir un chat al juego como medio de comunicación para así potencializar la colaboratividad entre padre e hijo/a dentro del juego.
 
 ## Acciones a seguir para el sprint 2
-Será una aplicación web (juego)
-La temática del juego será basado en palabras.
-Cuando se complete un nivel, o se logre un objetivo se reproducirá un sonido de recompensa y se mostrará una animación para alentar al niño a seguir jugando.
-Se agregará un chat en el juego para que puedan comunicarse padre e hijo/a.
-La interfaz del juego debe ser orientada a niños de entre 8 y 10 años, independientemente del sexo del jugador.
+* Será una aplicación web (juego)
+* La temática del juego será basado en palabras.
+* Cuando se complete un nivel, o se logre un objetivo se reproducirá un sonido de recompensa y se mostrará una animación para alentar al niño a seguir jugando.
+* Se agregará un chat en el juego para que puedan comunicarse padre e hijo/a.
+* La interfaz del juego debe ser orientada a niños de entre 8 y 10 años, independientemente del sexo del jugador.
