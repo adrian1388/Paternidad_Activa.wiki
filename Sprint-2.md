@@ -1,24 +1,44 @@
+# Sprint 2
 Inicia 17 de Dic, termina 31 de Dic
 
-## Meta de Sprint 2
-
-El producto como prototipo estará completamente probado.
-El prototipo con gran parte de la funcionalidad estará desarrollado.
-
-Se trabajarán por lo menos una hora diaria en grupo de manera remota en la noche. Semanalmente se trabajarán al menos 6 horas y por lo menos 3 de ellas con el ayudante académico.
-
-Los días sábados se probarán con los usuarios mientras que las reuniones con el Product Owner serán los jueves a las 3:30PM
+## Meta del Sprint 2
+El producto como prototipo estará completamente probado. El prototipo con gran parte de la funcionalidad estará desarrollado.
 
 ## Hipótesis / Historias de Usuario para el Sprint 2
+**Hipótesis 1:** Creemos que creando un juego interactivo de turnos entre padre e hijo/a, ellos podrán lograr la obtención de objetivos en común de forma colaborativa. Sabemos que esto es cierto cuando  puedan coordinar sus actividades para completar un objetivo.
 
-* Creemos que implementando un sistema de videollamadas padre e hijo podrían interactuar directamente y en tiempo real. Sabremos que esto es cierto cuando estas llamadas sean, en tiempo, prolongadas (pasando un umbral).
+**Hipótesis 2:** Creemos que agregando una forma de que el padre pueda ayudar al hijo/a en la solución de un problema, podremos ayudar generando temas de conversación con entre padre e hijo/a. Sabremos que esto es cierto cuando 
 
-* Creemos que implementando una aplicación web de mensajería padre e hijo podrían comunicarse a cualquier hora del día sin sentirse obligados a responder en el instante. Sabremos que esto es cierto si padre e hijo no pierden contacto por más de un día.
+**Hipótesis 3:** Creemos que agregando en el juego un recuadro que permita compartir audio y video entre padre e hijo/a, se potencializaría la comunicación mientras juegan. Sabremos que esto es cierto cuando prefieran utilizar dicha funcionalidad mientras juegan.
 
-* Creemos que la implementación de una mensajería instantánea, mientras están jugando, ayudará a lograr **en conjunto** los objetivos del juego por cada nivel. Sabremos que esto es cierto cuando la cantidad de mensajes mientras juegan es mayor a cierto umbral.
+**Hipótesis 4:** Creemos que utilizando temas con que los niños de entre 8 y 10 estén familiarizados (animales de granja, mascotas, etc.) conseguiremos que el niño/a se sienta más atraído a avanzar con el papa en las diferentes temáticas del juego. Sabremos que esto es cierto cuando en cada sesión de juego completen como mínimo un subnivel.
 
-## Hipótesis / Historias de Usuario para el Sprint 3
+## Organización de trabajo para el sprint 2
 
-* Creemos que la ubicación del video del papá para el niño o visceversa, mientras están jugando, ayudará a hacer el juego más entretenido para ambos. Sabremos que esto es cierto cuando la cantidad en tiempo de juego sea mayor que sin video.
+**¿Qué días del sprint van a trabajar?**
 
-* Creemos que si proveemos una forma de potencializar e inculcar la comunicación de temas en común entre padre e hijo/a, podremos ayudar a mejorar la calidad de comunicación entre padre e hijo/a. Sabremos que esto es cierto cuando el niño converse con su padre no solo sobre temas de la escuela, sino también que sientan interés en conversar sobre temáticas en común.
+Todos los días de la semana de forma individual
+
+**Horas de trabajo individual**
+
+2 horas diarias de forma individual
+
+**Horas de trabajo en grupo**
+
+6 horas semanales en grupo 
+
+**¿Qué días del sprint van a reunirse con los usuarios?**
+
+Dependiendo en la disponibilidad del usuario, una visita por semana en la noche
+
+**¿A qué hora van a hacer los standup meetings diarios?
+
+En la noche a las 22:00
+
+**Planificar meetings con el product owner**
+
+Los jueves a las 15:30 xD
+
+**¿Qué días van a probar sus avances?**
+
+El día de reunión con los usuarios, o el día de trabajo grupal.
