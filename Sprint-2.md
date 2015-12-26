@@ -31,7 +31,7 @@ Todos los días de la semana de forma individual
 
 Dependiendo en la disponibilidad del usuario, una visita por semana en la noche
 
-**¿A qué hora van a hacer los standup meetings diarios?
+**¿A qué hora van a hacer los standup meetings diarios?**
 
 En la noche a las 22:00
 
